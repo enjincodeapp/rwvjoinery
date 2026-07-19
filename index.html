@@ -1,17 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>RWV Joinery & Woodwork | Premium Craftsmanship in South Africa</title>
-  <meta name="description" content="RWV Joinery & Woodwork — Premium bespoke joinery, custom kitchens, and fine woodwork in South Africa. Precision craftsmanship, built to last.">
+  <meta name="description"
+    content="RWV Joinery & Woodwork — Premium bespoke joinery, custom kitchens, and fine woodwork in South Africa. Precision craftsmanship, built to last.">
   <link rel="icon" href="LOGO.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+    rel="stylesheet">
   <style>
     /* ===== RESET & BASE ===== */
-    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    *,
+    *::before,
+    *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
     :root {
       /* Core palette */
@@ -58,11 +68,14 @@
       --radius-lg: 0.5rem;
 
       /* Shadows */
-      --shadow-ambient: 0 4px 20px rgba(0,0,0,0.08);
-      --shadow-ambient-lg: 0 8px 40px rgba(0,0,0,0.12);
+      --shadow-ambient: 0 4px 20px rgba(0, 0, 0, 0.08);
+      --shadow-ambient-lg: 0 8px 40px rgba(0, 0, 0, 0.12);
     }
 
-    html { scroll-behavior: smooth; font-size: 16px; }
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
 
     body {
       font-family: var(--font-body);
@@ -73,9 +86,20 @@
       -moz-osx-font-smoothing: grayscale;
     }
 
-    img { display: block; max-width: 100%; height: auto; }
-    a { color: inherit; text-decoration: none; }
-    ul { list-style: none; }
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    ul {
+      list-style: none;
+    }
 
     .container {
       width: 100%;
@@ -85,11 +109,17 @@
     }
 
     @media (min-width: 768px) {
-      .container { padding: 0 var(--space-2xl); }
+      .container {
+        padding: 0 var(--space-2xl);
+      }
     }
 
     /* ===== TYPOGRAPHY ===== */
-    h1, h2, h3, h4, h5 {
+    h1,
+    h2,
+    h3,
+    h4,
+    h5 {
       font-family: var(--font-heading);
       font-weight: 700;
       line-height: 1.15;
@@ -129,6 +159,7 @@
       color: var(--white);
       border-color: var(--red);
     }
+
     .btn-primary:hover {
       background: var(--red-hover);
       border-color: var(--red-hover);
@@ -141,6 +172,7 @@
       color: var(--charcoal);
       border-color: var(--charcoal);
     }
+
     .btn-secondary:hover {
       background: var(--charcoal);
       color: var(--white);
@@ -151,6 +183,7 @@
       color: var(--white);
       border-color: var(--white);
     }
+
     .btn-outline-white:hover {
       background: var(--white);
       color: var(--charcoal);
@@ -208,7 +241,9 @@
     }
 
     @media (min-width: 768px) {
-      .nav-links { display: flex; }
+      .nav-links {
+        display: flex;
+      }
     }
 
     .nav-links a {
@@ -231,15 +266,22 @@
       transition: width 0.25s ease;
     }
 
-    .nav-links a:hover { color: var(--charcoal); }
-    .nav-links a:hover::after { width: 100%; }
+    .nav-links a:hover {
+      color: var(--charcoal);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
 
     .nav-cta {
       display: none;
     }
 
     @media (min-width: 768px) {
-      .nav-cta { display: inline-flex; }
+      .nav-cta {
+        display: inline-flex;
+      }
     }
 
     /* Mobile menu */
@@ -265,13 +307,19 @@
     .nav-toggle.active span:nth-child(1) {
       transform: rotate(45deg) translate(5px, 5px);
     }
-    .nav-toggle.active span:nth-child(2) { opacity: 0; }
+
+    .nav-toggle.active span:nth-child(2) {
+      opacity: 0;
+    }
+
     .nav-toggle.active span:nth-child(3) {
       transform: rotate(-45deg) translate(5px, -5px);
     }
 
     @media (min-width: 768px) {
-      .nav-toggle { display: none; }
+      .nav-toggle {
+        display: none;
+      }
     }
 
     .mobile-menu {
@@ -307,7 +355,9 @@
       display: block;
     }
 
-    .mobile-menu .btn { margin-top: var(--space-lg); }
+    .mobile-menu .btn {
+      margin-top: var(--space-lg);
+    }
 
     /* ===== HERO ===== */
     .hero {
@@ -347,7 +397,7 @@
       position: absolute;
       inset: 0;
       z-index: 2;
-      background: linear-gradient(180deg, rgba(26,26,26,0.4) 0%, rgba(26,26,26,0.7) 60%, rgba(26,26,26,0.9) 100%);
+      background: linear-gradient(180deg, rgba(26, 26, 26, 0.4) 0%, rgba(26, 26, 26, 0.7) 60%, rgba(26, 26, 26, 0.9) 100%);
     }
 
     .hero-indicators {
@@ -362,7 +412,7 @@
     .hero-dot {
       width: 32px;
       height: 3px;
-      background: rgba(255,255,255,0.3);
+      background: rgba(255, 255, 255, 0.3);
       border: none;
       border-radius: 2px;
       cursor: pointer;
@@ -376,7 +426,7 @@
     }
 
     .hero-dot:hover {
-      background: rgba(255,255,255,0.6);
+      background: rgba(255, 255, 255, 0.6);
     }
 
     .hero-dot.active:hover {
@@ -416,7 +466,7 @@
     .hero p {
       font-family: var(--font-body);
       font-size: clamp(1rem, 2vw, 1.125rem);
-      color: rgba(255,255,255,0.75);
+      color: rgba(255, 255, 255, 0.75);
       line-height: 1.7;
       margin-bottom: var(--space-2xl);
       max-width: 540px;
@@ -438,7 +488,7 @@
       flex-direction: column;
       align-items: center;
       gap: var(--space-sm);
-      color: rgba(255,255,255,0.5);
+      color: rgba(255, 255, 255, 0.5);
       font-family: var(--font-heading);
       font-size: 0.75rem;
       font-weight: 500;
@@ -450,12 +500,19 @@
     .hero-scroll svg {
       width: 20px;
       height: 20px;
-      stroke: rgba(255,255,255,0.5);
+      stroke: rgba(255, 255, 255, 0.5);
     }
 
     @keyframes scrollBounce {
-      0%, 100% { transform: translateX(-50%) translateY(0); }
-      50% { transform: translateX(-50%) translateY(8px); }
+
+      0%,
+      100% {
+        transform: translateX(-50%) translateY(0);
+      }
+
+      50% {
+        transform: translateX(-50%) translateY(8px);
+      }
     }
 
     /* ===== ABOUT ===== */
@@ -478,9 +535,13 @@
       }
     }
 
-    .about-content { max-width: 520px; }
+    .about-content {
+      max-width: 520px;
+    }
 
-    .about-content .label { margin-bottom: var(--space-md); }
+    .about-content .label {
+      margin-bottom: var(--space-md);
+    }
 
     .about-content h2 {
       font-size: clamp(1.75rem, 4vw, 2.25rem);
@@ -555,7 +616,9 @@
       margin: 0 auto var(--space-3xl);
     }
 
-    .section-header .label { margin-bottom: var(--space-md); }
+    .section-header .label {
+      margin-bottom: var(--space-md);
+    }
 
     .section-header h2 {
       font-size: clamp(1.75rem, 4vw, 2.25rem);
@@ -575,7 +638,9 @@
     }
 
     @media (min-width: 768px) {
-      .services-grid { grid-template-columns: repeat(3, 1fr); }
+      .services-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
     }
 
     .service-card {
@@ -638,7 +703,9 @@
     }
 
     @media (min-width: 640px) {
-      .projects-grid { grid-template-columns: repeat(2, 1fr); }
+      .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
     }
 
     @media (min-width: 1024px) {
@@ -670,7 +737,7 @@
     .project-overlay {
       position: absolute;
       inset: 0;
-      background: linear-gradient(to top, rgba(26,26,26,0.8) 0%, transparent 60%);
+      background: linear-gradient(to top, rgba(26, 26, 26, 0.8) 0%, transparent 60%);
       display: flex;
       flex-direction: column;
       justify-content: flex-end;
@@ -679,7 +746,9 @@
       transition: opacity 0.35s ease;
     }
 
-    .project-card:hover .project-overlay { opacity: 1; }
+    .project-card:hover .project-overlay {
+      opacity: 1;
+    }
 
     .project-overlay h3 {
       color: var(--white);
@@ -713,7 +782,9 @@
       }
     }
 
-    .project-card.featured .project-overlay { opacity: 1; }
+    .project-card.featured .project-overlay {
+      opacity: 1;
+    }
 
     .project-card.featured .project-overlay h3 {
       font-size: 1.25rem;
@@ -726,8 +797,13 @@
       color: var(--white);
     }
 
-    .process .section-header h2 { color: var(--white); }
-    .process .section-header p { color: rgba(255,255,255,0.6); }
+    .process .section-header h2 {
+      color: var(--white);
+    }
+
+    .process .section-header p {
+      color: rgba(255, 255, 255, 0.6);
+    }
 
     .process-grid {
       display: grid;
@@ -736,7 +812,9 @@
     }
 
     @media (min-width: 768px) {
-      .process-grid { grid-template-columns: repeat(4, 1fr); }
+      .process-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
     }
 
     .process-step {
@@ -762,7 +840,7 @@
     }
 
     .process-step p {
-      color: rgba(255,255,255,0.5);
+      color: rgba(255, 255, 255, 0.5);
       font-size: 0.875rem;
       line-height: 1.6;
     }
@@ -832,7 +910,7 @@
       right: -10%;
       width: 400px;
       height: 400px;
-      background: rgba(255,255,255,0.05);
+      background: rgba(255, 255, 255, 0.05);
       border-radius: 50%;
     }
 
@@ -843,7 +921,7 @@
       left: -5%;
       width: 300px;
       height: 300px;
-      background: rgba(255,255,255,0.03);
+      background: rgba(255, 255, 255, 0.03);
       border-radius: 50%;
     }
 
@@ -862,7 +940,7 @@
     }
 
     .cta-content p {
-      color: rgba(255,255,255,0.8);
+      color: rgba(255, 255, 255, 0.8);
       font-size: 1rem;
       margin-bottom: var(--space-xl);
     }
@@ -886,9 +964,13 @@
       }
     }
 
-    .contact-info { max-width: 400px; }
+    .contact-info {
+      max-width: 400px;
+    }
 
-    .contact-info .label { margin-bottom: var(--space-md); }
+    .contact-info .label {
+      margin-bottom: var(--space-md);
+    }
 
     .contact-info h2 {
       font-size: clamp(1.75rem, 4vw, 2.25rem);
@@ -896,7 +978,7 @@
       margin-bottom: var(--space-md);
     }
 
-    .contact-info > p {
+    .contact-info>p {
       color: var(--on-surface-variant);
       margin-bottom: var(--space-2xl);
     }
@@ -959,7 +1041,9 @@
       transition: color 0.2s;
     }
 
-    .contact-item-value a:hover { color: var(--red); }
+    .contact-item-value a:hover {
+      color: var(--red);
+    }
 
     .contact-form {
       display: flex;
@@ -967,7 +1051,10 @@
       gap: var(--space-lg);
     }
 
-    .form-group { display: flex; flex-direction: column; }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+    }
 
     .form-group label {
       font-family: var(--font-heading);
@@ -995,10 +1082,13 @@
     .form-group textarea:focus,
     .form-group select:focus {
       border-color: var(--charcoal);
-      box-shadow: 0 0 0 2px rgba(26,26,26,0.08);
+      box-shadow: 0 0 0 2px rgba(26, 26, 26, 0.08);
     }
 
-    .form-group textarea { resize: vertical; min-height: 120px; }
+    .form-group textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
 
     .form-row {
       display: grid;
@@ -1007,7 +1097,9 @@
     }
 
     @media (min-width: 640px) {
-      .form-row { grid-template-columns: 1fr 1fr; }
+      .form-row {
+        grid-template-columns: 1fr 1fr;
+      }
     }
 
     /* ===== MAP ===== */
@@ -1054,7 +1146,7 @@
     /* ===== FOOTER ===== */
     .footer {
       background: var(--charcoal);
-      color: rgba(255,255,255,0.6);
+      color: rgba(255, 255, 255, 0.6);
       padding: var(--space-3xl) 0 var(--space-xl);
     }
 
@@ -1095,7 +1187,11 @@
       margin-bottom: var(--space-lg);
     }
 
-    .footer-col ul { display: flex; flex-direction: column; gap: var(--space-sm); }
+    .footer-col ul {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
 
     .footer-col a {
       font-size: 0.875rem;
@@ -1104,11 +1200,13 @@
       padding: 2px 0;
     }
 
-    .footer-col a:hover { color: var(--white); }
+    .footer-col a:hover {
+      color: var(--white);
+    }
 
     .footer-bottom {
       padding-top: var(--space-xl);
-      border-top: 1px solid rgba(255,255,255,0.1);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
       display: flex;
       flex-direction: column;
       gap: var(--space-md);
@@ -1137,7 +1235,7 @@
     .footer-social a {
       width: 36px;
       height: 36px;
-      border: 1px solid rgba(255,255,255,0.15);
+      border: 1px solid rgba(255, 255, 255, 0.15);
       border-radius: var(--radius);
       display: flex;
       align-items: center;
@@ -1153,10 +1251,12 @@
     .footer-social svg {
       width: 16px;
       height: 16px;
-      fill: rgba(255,255,255,0.7);
+      fill: rgba(255, 255, 255, 0.7);
     }
 
-    .footer-social a:hover svg { fill: var(--white); }
+    .footer-social a:hover svg {
+      fill: var(--white);
+    }
 
     /* ===== ANIMATIONS ===== */
     .fade-in {
@@ -1171,10 +1271,16 @@
     }
 
     /* ===== UTILITIES ===== */
-    .text-center { text-align: center; }
-    .mt-0 { margin-top: 0; }
+    .text-center {
+      text-align: center;
+    }
+
+    .mt-0 {
+      margin-top: 0;
+    }
   </style>
 </head>
+
 <body>
 
   <!-- ===== NAVIGATION ===== -->
@@ -1230,7 +1336,8 @@
     <div class="container hero-content">
       <span class="label">Bespoke Joinery & Woodwork</span>
       <h1>Crafted With Precision, Built to Last</h1>
-      <p>RWV Joinery delivers premium custom woodwork and joinery solutions across South Africa — from bespoke kitchens to architectural installations, every piece is shaped by master craftsmanship.</p>
+      <p>RWV Joinery delivers premium custom woodwork and joinery solutions across South Africa — from bespoke kitchens
+        to architectural installations, every piece is shaped by master craftsmanship.</p>
       <div class="hero-buttons">
         <a href="#contact" class="btn btn-primary">Request a Quote</a>
         <a href="#projects" class="btn btn-outline-white">View Our Work</a>
@@ -1239,7 +1346,7 @@
     <div class="hero-scroll">
       <span>Scroll</span>
       <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M12 5v14M19 12l-7 7-7-7"/>
+        <path d="M12 5v14M19 12l-7 7-7-7" />
       </svg>
     </div>
   </section>
@@ -1251,8 +1358,11 @@
         <div class="about-content fade-in">
           <span class="label">About Us</span>
           <h2>Where Precision Meets Craftsmanship</h2>
-          <p>At RWV Joinery & Woodwork, we combine time-honoured woodworking traditions with modern precision engineering. Based in South Africa, we serve discerning homeowners, architects, and builders who demand nothing less than excellence.</p>
-          <p>From concept to installation, our team of skilled joiners brings decades of experience to every project — ensuring each joint is tight, each finish is flawless, and each piece tells a story of quality.</p>
+          <p>At RWV Joinery & Woodwork, we combine time-honoured woodworking traditions with modern precision
+            engineering. Based in South Africa, we serve discerning homeowners, architects, and builders who demand
+            nothing less than excellence.</p>
+          <p>From concept to installation, our team of skilled joiners brings decades of experience to every project —
+            ensuring each joint is tight, each finish is flawless, and each piece tells a story of quality.</p>
           <div class="about-stats">
             <div>
               <div class="stat-number">10+</div>
@@ -1281,50 +1391,82 @@
       <div class="section-header fade-in">
         <span class="label">What We Do</span>
         <h2>Expert Joinery Services</h2>
-        <p>From bespoke cabinetry to full-scale architectural woodwork, we deliver end-to-end solutions tailored to your vision.</p>
+        <p>From bespoke cabinetry to full-scale architectural woodwork, we deliver end-to-end solutions tailored to your
+          vision.</p>
       </div>
       <div class="services-grid">
         <div class="service-card fade-in">
           <div class="service-icon">
-            <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            <svg viewBox="0 0 24 24">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              <polyline points="9 22 9 12 15 12 15 22" />
+            </svg>
           </div>
           <h3>Custom Kitchens</h3>
-          <p>Bespoke kitchen design and installation — from modern minimalist to classic timber finishes. Every cabinet, drawer, and countertop built to your exact specifications.</p>
+          <p>Bespoke kitchen design and installation — from modern minimalist to classic timber finishes. Every cabinet,
+            drawer, and countertop built to your exact specifications.</p>
         </div>
         <div class="service-card fade-in">
           <div class="service-icon">
-            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+            <svg viewBox="0 0 24 24">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+              <line x1="3" y1="9" x2="21" y2="9" />
+              <line x1="9" y1="21" x2="9" y2="9" />
+            </svg>
           </div>
           <h3>Built-in Cupboards</h3>
-          <p>Space-optimising built-in solutions for bedrooms, pantries, and living spaces. Seamless integration with your home's architecture and style.</p>
+          <p>Space-optimising built-in solutions for bedrooms, pantries, and living spaces. Seamless integration with
+            your home's architecture and style.</p>
         </div>
         <div class="service-card fade-in">
           <div class="service-icon">
-            <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2L2 7l10 5 10-5-10-5z" />
+              <path d="M2 17l10 5 10-5" />
+              <path d="M2 12l10 5 10-5" />
+            </svg>
           </div>
           <h3>Architectural Joinery</h3>
-          <p>Doors, windows, staircases, and feature walls — precision-crafted architectural elements that define the character of your space.</p>
+          <p>Doors, windows, staircases, and feature walls — precision-crafted architectural elements that define the
+            character of your space.</p>
         </div>
         <div class="service-card fade-in">
           <div class="service-icon">
-            <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            <svg viewBox="0 0 24 24">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+              <line x1="16" y1="13" x2="8" y2="13" />
+              <line x1="16" y1="17" x2="8" y2="17" />
+            </svg>
           </div>
           <h3>Custom Furniture</h3>
-          <p>Handcrafted tables, shelving units, entertainment centres, and statement pieces designed to complement your lifestyle and space.</p>
+          <p>Handcrafted tables, shelving units, entertainment centres, and statement pieces designed to complement your
+            lifestyle and space.</p>
         </div>
         <div class="service-card fade-in">
           <div class="service-icon">
-            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="3" />
+              <path
+                d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+            </svg>
           </div>
           <h3>Restoration & Refinishing</h3>
-          <p>Breathing new life into heritage woodwork. We restore, repair, and refinish existing joinery to preserve its beauty and structural integrity.</p>
+          <p>Breathing new life into heritage woodwork. We restore, repair, and refinish existing joinery to preserve
+            its beauty and structural integrity.</p>
         </div>
         <div class="service-card fade-in">
           <div class="service-icon">
-            <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <svg viewBox="0 0 24 24">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
           </div>
           <h3>Commercial Fit-Outs</h3>
-          <p>Complete woodwork fit-outs for offices, restaurants, retail spaces, and hospitality venues — on time, on budget, and built to commercial standards.</p>
+          <p>Complete woodwork fit-outs for offices, restaurants, retail spaces, and hospitality venues — on time, on
+            budget, and built to commercial standards.</p>
         </div>
       </div>
     </div>
@@ -1425,7 +1567,8 @@
         <div class="process-step fade-in">
           <div class="step-number">01</div>
           <h3>Consultation</h3>
-          <p>We listen to your vision, assess the space, and discuss materials, timelines, and budget to align on a clear plan.</p>
+          <p>We listen to your vision, assess the space, and discuss materials, timelines, and budget to align on a
+            clear plan.</p>
         </div>
         <div class="process-step fade-in">
           <div class="step-number">02</div>
@@ -1435,12 +1578,14 @@
         <div class="process-step fade-in">
           <div class="step-number">03</div>
           <h3>Craft & Build</h3>
-          <p>Our workshop brings the design to life using premium timber, traditional joinery techniques, and modern precision tools.</p>
+          <p>Our workshop brings the design to life using premium timber, traditional joinery techniques, and modern
+            precision tools.</p>
         </div>
         <div class="process-step fade-in">
           <div class="step-number">04</div>
           <h3>Install & Finish</h3>
-          <p>Expert on-site installation by our team, followed by final finishing touches to ensure a flawless result.</p>
+          <p>Expert on-site installation by our team, followed by final finishing touches to ensure a flawless result.
+          </p>
         </div>
       </div>
     </div>
@@ -1455,7 +1600,9 @@
       </div>
       <div class="testimonial-card fade-in">
         <div class="testimonial-quote">&ldquo;</div>
-        <blockquote>RWV Joinery transformed our kitchen beyond what we imagined. The attention to detail, the quality of the finish, and their professionalism throughout the project was outstanding. We couldn't be happier with the result.</blockquote>
+        <blockquote>RWV Joinery transformed our kitchen beyond what we imagined. The attention to detail, the quality of
+          the finish, and their professionalism throughout the project was outstanding. We couldn't be happier with the
+          result.</blockquote>
         <div class="testimonial-author">Satisfied Client</div>
         <div class="testimonial-role">Homeowner, Pretoria</div>
       </div>
@@ -1468,7 +1615,8 @@
       <div class="cta-content fade-in">
         <h2>Ready to Start Your Project?</h2>
         <p>Get in touch for a free consultation and quote. Let's bring your woodworking vision to life.</p>
-        <a href="#contact" class="btn btn-primary" style="background:var(--white); color:var(--red); border-color:var(--white);">Get Your Free Quote</a>
+        <a href="#contact" class="btn btn-primary"
+          style="background:var(--white); color:var(--red); border-color:var(--white);">Get Your Free Quote</a>
       </div>
     </div>
   </section>
@@ -1484,7 +1632,10 @@
           <div class="contact-details">
             <div class="contact-item">
               <div class="contact-item-icon">
-                <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <svg viewBox="0 0 24 24">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
               </div>
               <div class="contact-item-text">
                 <span class="contact-item-label">Email</span>
@@ -1493,7 +1644,10 @@
             </div>
             <div class="contact-item">
               <div class="contact-item-icon">
-                <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
               </div>
               <div class="contact-item-text">
                 <span class="contact-item-label">Phone</span>
@@ -1502,7 +1656,10 @@
             </div>
             <div class="contact-item">
               <div class="contact-item-icon">
-                <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <svg viewBox="0 0 24 24">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
               </div>
               <div class="contact-item-text">
                 <span class="contact-item-label">Location</span>
@@ -1543,7 +1700,9 @@
           </div>
           <div class="form-group">
             <label for="message">Project Details</label>
-            <textarea id="message" name="message" placeholder="Tell us about your project — size, style, timeline, and any specific requirements..." required></textarea>
+            <textarea id="message" name="message"
+              placeholder="Tell us about your project — size, style, timeline, and any specific requirements..."
+              required></textarea>
           </div>
           <button type="submit" class="btn btn-primary" style="align-self:flex-start;">Send Enquiry</button>
         </form>
@@ -1554,7 +1713,10 @@
   <!-- ===== MAP ===== -->
   <div class="map-section">
     <div class="map-placeholder">
-      <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+        <circle cx="12" cy="10" r="3" />
+      </svg>
       <p>Proudly serving South Africa</p>
     </div>
   </div>
@@ -1565,7 +1727,8 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <img src="LOGO.png" alt="RWV Joinery">
-          <p>Premium bespoke joinery and woodwork crafted with precision. Serving South Africa with excellence since inception.</p>
+          <p>Premium bespoke joinery and woodwork crafted with precision. Serving South Africa with excellence since
+            inception.</p>
         </div>
         <div class="footer-col">
           <h4>Services</h4>
@@ -1599,14 +1762,23 @@
       <div class="footer-bottom">
         <p>&copy; 2026 RWV Joinery & Woodwork. All rights reserved.</p>
         <div class="footer-social">
-          <a href="#" aria-label="Facebook">
-            <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          <a href="https://www.facebook.com/RWVJoineryandWoodworks" aria-label="Facebook">
+            <svg viewBox="0 0 24 24">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+            </svg>
           </a>
-          <a href="#" aria-label="Instagram">
-            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          <a href="https://www.instagram.com/rwvjoineryandwoodworks/" aria-label="Instagram">
+            <svg viewBox="0 0 24 24">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
           </a>
-          <a href="#" aria-label="WhatsApp">
-            <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <a href="https://wa.me/+27739149084" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg>
           </a>
         </div>
       </div>
@@ -1676,7 +1848,7 @@
 
     // === SMOOTH SCROLL FOR NAV LINKS ===
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function(e) {
+      anchor.addEventListener('click', function (e) {
         e.preventDefault();
         const target = document.querySelector(this.getAttribute('href'));
         if (target) {
@@ -1720,4 +1892,5 @@
     }
   </script>
 </body>
+
 </html>
